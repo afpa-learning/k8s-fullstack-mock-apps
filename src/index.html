@@ -16,30 +16,19 @@
   </header>
 
   <main>
-    <h1>v0.0.2</h1>
-    <section class="intro">
-      <h1>Lorem ipsum dolor sit amet, consectetur adipiscing elit</h1>
-      <p class="lead">
-        Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam,
-        quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
-      </p>
+    <h1>Afpa Mock</h1>
+    <section class="content-info">
+      <p>Version de l'image : v0.0.3</p>
+      <p>Application de test, image de conteneur disponible <a href="https://github.com/afpa-learning/afpa-mock-static-site/pkgs/container/afpa-mock-static-site">ici</a>.</p>
     </section>
 
-    <section class="content">
-      <p>
-        Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla
-        pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt
-        mollit anim id est laborum.
-      </p>
-      <p>
-        Curabitur pretium tincidunt lacus. Nulla gravida orci a odio. Nullam varius, turpis et commodo
-        pharetra, est eros bibendum elit, nec luctus magna felis sollicitudin mauris. Integer in mauris
-        eu nibh euismod gravida.
-      </p>
-      <p>
-        Praesent blandit dolor. Sed non quam. In vel mi sit amet augue congue elementum. Morbi in ipsum
-        sit amet pede facilisis laoreet. Donec lacus nunc, viverra nec, blandit vel, egestas et, augue.
-      </p>
+    <section class="content-backend">
+      <div id="content-backend-url">
+        <label for="backend-url">URL backend :</label>
+        <input type="text" id="backend-url"></input>
+        <button class="button" onclick="executeHTTPRequest(event)">Test</button>
+      </div>
+      <pre id="backend-response">Réponse du backend...<pre>
     </section>
   </main>
 
@@ -48,5 +37,6 @@
   </footer>
 
   <script src="script.js"></script>
+  <script src="config.js"></script>
 </body>
 </html>

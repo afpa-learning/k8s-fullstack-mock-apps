@@ -74,7 +74,36 @@ h1 {
   color: var(--muted);
 }
 
-.content p { max-width: var(--measure); margin: 0 0 1.25rem; }
+.button {
+  border-radius: 5px;
+  border: 0;
+  background-color: var(--green);
+  cursor: pointer;
+  padding: 5px;
+}
+
+.content-backend {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+#content-backend-url {
+  display: flex;
+  flex-direction: row;
+  gap: 5px;
+}
+
+#backend-url {
+  min-width: 300px;
+}
+
+/* Style de la réponse backend */
+#backend-response {
+  background-color: black;
+  border-radius: 5px;
+  min-height: 300px;
+}
 
 .site-footer {
   padding-block: 1.5rem;

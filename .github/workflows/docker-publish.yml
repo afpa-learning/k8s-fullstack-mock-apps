@@ -36,7 +36,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        project: [frontend_mock, backend_mock]
+        project: [frontend_mock, backend_mock, db_mock]
 
     # Les étapes suivantes s'appliqueront POUR CHAQUE PROJET (1 job par projet)
     # (et ça, c'est pratique)

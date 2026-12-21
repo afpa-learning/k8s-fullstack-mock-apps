@@ -1,15 +1,3 @@
-
-
-CREATE ROLE "app-user" WITH 
-	NOSUPERUSER
-	NOCREATEDB
-	NOCREATEROLE
-	NOINHERIT
-	LOGIN PASSWORD 'supersecuredpassword!'
-	NOREPLICATION
-	NOBYPASSRLS
-	CONNECTION LIMIT -1;
-
 CREATE TABLE public."quote" (
 	id serial4 NOT NULL,
 	author varchar NOT NULL,

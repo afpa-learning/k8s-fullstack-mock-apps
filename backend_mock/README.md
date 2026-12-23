@@ -13,3 +13,20 @@ python -m venv .venv
 ```sh
 source .venv/bin/activate
 ```
+
+L'activation de l'environnement virtuel assigne une valeur à la variable `$VIRTUAL_ENV`.o
+
+Pour vérifier le chemin vers le `venv` :
+```sh
+echo $VIRTUAL_ENV
+```
+
+3. Installer les dépendances :
+```sh
+pip install
+```
+
+4. Démarrer l'application :
+```sh
+flask --app '__init__:create_app' run --debug
+```
